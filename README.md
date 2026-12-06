@@ -50,3 +50,12 @@ Unlocked the target document using the cracked password to verify the second fla
 ![PM2 Entering Password](entering%20pswd2.png)
 
 ![Flag 2 Captured](flag2.png)
+
+---
+
+## Key Security Takeaways
+* **Hashing vs. Encryption:** Encryption is a two-way process reversible with the proper key, whereas hashing is a one-way cryptographic function used to verify passwords without storing them in plaintext.
+* **Dictionary Attack Vulnerabilities:** Short or common dictionary-based passwords can be recovered within seconds using automated tools, reinforcing the need for long, complex passphrases and multi-factor authentication (MFA).
+
+## Disclaimer
+All activities and tools documented in this repository were executed strictly for educational purposes within an authorized lab environment using sample files provided by Networkwalks Academy.
